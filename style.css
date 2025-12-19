@@ -1,0 +1,30 @@
+body {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    background-color: #ffffff;
+}
+
+.custom-table {
+    border-collapse: collapse;
+    width: 80%;
+    table-layout: fixed;
+}
+
+.custom-table th,
+.custom-table td {
+    border: 3px solid black;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.custom-table th {
+    background-color: #ffb6c1; /* pink */
+    padding: 10px;
+    font-weight: bold;
+}
+
+.custom-table .body {
+    background-color: #b7e61d; /* green */
+    height: 250px;
+}
