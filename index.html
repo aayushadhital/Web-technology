@@ -2,28 +2,26 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Styled Table</title>
+    <title>CSS Layout</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<table class="custom-table">
-    <tr>
-        <th rowspan="2">S.N.</th>
-        <th colspan="2">Name</th>
-        <th rowspan="2">Address</th>
-    </tr>
-    <tr>
-        <th>First</th>
-        <th>Last</th>
-    </tr>
-    <tr>
-        <td class="body"></td>
-        <td class="body"></td>
-        <td class="body"></td>
-        <td class="body"></td>
-    </tr>
-</table>
+<div class="container">
+
+    <div class="header"></div>
+
+    <div class="middle">
+        <div class="left"></div>
+        <div class="center"></div>
+        <div class="right"></div>
+    </div>
+
+    <div class="strip"></div>
+
+    <div class="footer"></div>
+
+</div>
 
 </body>
 </html>

@@ -1,30 +1,59 @@
 body {
+    margin: 0;
+    padding: 0;
+    background: white;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    margin: 30px auto;
+    border: 4px solid black;
+}
+
+/* Top yellow bar */
+.header {
+    height: 60px;
+    background: yellow;
+    border-bottom: 4px solid black;
+}
+
+/* Middle section */
+.middle {
     display: flex;
-    justify-content: center;
-    margin-top: 40px;
-    background-color: #ffffff;
+    height: 300px;
 }
 
-.custom-table {
-    border-collapse: collapse;
-    width: 80%;
-    table-layout: fixed;
+/* Left red */
+.left {
+    width: 25%;
+    background: red;
+    border-right: 4px solid black;
 }
 
-.custom-table th,
-.custom-table td {
-    border: 3px solid black;
-    text-align: center;
-    font-family: Arial, sans-serif;
+/* Center pink */
+.center {
+    width: 45%;
+    background: pink;
+    border-right: 4px solid black;
 }
 
-.custom-table th {
-    background-color: #ffb6c1; /* pink */
-    padding: 10px;
-    font-weight: bold;
+/* Right green */
+.right {
+    width: 30%;
+    background: yellowgreen;
 }
 
-.custom-table .body {
-    background-color: #b7e61d; /* green */
-    height: 250px;
+/* Blue strip */
+.strip {
+    height: 60px;
+    background: lightblue;
+    border-top: 4px solid black;
+    border-bottom: 4px solid black;
+}
+
+/* Bottom green */
+.footer {
+    height: 60px;
+    background: yellowgreen;
 }
